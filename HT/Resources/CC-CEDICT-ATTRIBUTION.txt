@@ -1,0 +1,9 @@
+CC-CEDICT — a bilingual Chinese-English dictionary
+
+Creator: The CC-CEDICT Project (originally MDBG, continuing the CEDICT project begun by Paul Denisowski)
+Source: https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+Snapshot: 2026-06-04, obtained from https://github.com/poliwhirl555/cc-canto-cedict-jsons
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+License text: https://creativecommons.org/licenses/by-sa/4.0/
+
+The CC-CEDICT text data is included unmodified. Hjärna Talk reads it locally to look up Chinese words, pinyin, and English glosses. No dictionary entry content has been edited.

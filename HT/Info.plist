@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>HT discovers nearby TVs and audio receivers to route and stream playback on your local network.</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>HT uses System Settings to select the Marantz as audio output, System Events to start Panasonic mirroring, and Safari to read the current paused YouTube URL and time when saving a phrase reference.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_raop._tcp</string>
+		<string>_airplay._tcp</string>
+	</array>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>HT captures its TV Display window to mirror it directly to your Panasonic TV, and captures selected screen regions for offline Screen Region OCR.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Please allow access in order to capture audio from other apps.</string>
+	<key>description</key>
+	<false/>
+</dict>
+</plist>

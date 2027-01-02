@@ -1,0 +1,33 @@
+.DS_Store
+__MACOSX/
+
+# Xcode user-specific state
+xcuserdata/
+*.xcuserstate
+
+# Xcode build products
+DerivedData/
+build/
+*.xcarchive
+*.app
+
+# Local archives
+*.zip
+
+# User phrase/audio data (normally in ~/Library/Application Support/HjarnaTalk)
+phrases.json
+playlists.json
+train-themes.txt
+*.caf
+*.wav
+*.m4a
+*.mp3
+
+# Local secrets and logs
+.env
+.env.*
+*.log
+
+# Internal development notes (kept locally, not published)
+HT_Docs/
+AUDIT.md

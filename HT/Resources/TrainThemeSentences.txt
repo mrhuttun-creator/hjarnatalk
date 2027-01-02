@@ -1,0 +1,94 @@
+# Train theme sentences: theme<TAB>hanzi<TAB>english gloss.
+# Consecutive sentences in a theme intentionally share a content word so
+# the train can chain them like a storytelling word-chain game.
+# A user override with the same format at
+# ~/Library/Application Support/HjarnaTalk/train-theme-sentences.txt is
+# appended at load time.
+travel	我在开卡车。	I was driving a truck.
+travel	卡车从路上掉下去了。	The truck fell off the road.
+travel	这条路通向城市。	This road leads to the city.
+travel	城市里有一家旅馆。	There is a hotel in the city.
+travel	旅馆的房间很干净。	The hotel room is very clean.
+travel	房间里有一张地图。	There is a map in the room.
+travel	地图上画着一条河。	A river is drawn on the map.
+travel	河边停着一辆船。	A boat is moored by the river.
+travel	船慢慢地开走了。	The boat slowly sailed away.
+travel	开车的时候要小心。	Be careful when driving.
+food	我饿了，想吃米饭。	I am hungry and want to eat rice.
+food	米饭里放一点盐。	Put a little salt in the rice.
+food	盐放在厨房的桌子上。	The salt is on the table in the kitchen.
+food	厨房里有新鲜的蔬菜。	There are fresh vegetables in the kitchen.
+food	蔬菜和鸡蛋一起炒。	Stir-fry the vegetables with eggs.
+food	鸡蛋和牛奶是早饭。	Eggs and milk are breakfast.
+food	早饭里有一杯茶。	Breakfast includes a cup of tea.
+food	茶很热，慢慢喝。	The tea is hot; drink it slowly.
+food	喝完茶，我们去饭店。	After tea, we go to the restaurant.
+food	饭店里有很多好吃的菜。	The restaurant has many tasty dishes.
+daily	今天早上我很早就醒了。	I woke up very early this morning.
+daily	早上我喝了一杯水。	In the morning I drank a glass of water.
+daily	水杯放在桌子上。	The water glass is on the table.
+daily	桌子上有一本字典。	There is a dictionary on the table.
+daily	字典里有我不懂的词。	The dictionary has words I don't understand.
+daily	这个词很难，我问朋友。	This word is hard; I ask a friend.
+daily	朋友说他明天来我家。	My friend says he will come to my home tomorrow.
+daily	我家附近有一家商店。	There is a shop near my home.
+daily	商店里卖很多东西。	The shop sells many things.
+daily	东西买完以后，天黑了。	After buying things, it got dark.
+study	我正在学习中文。	I am learning Chinese.
+study	中文的汉字很难写。	Chinese characters are hard to write.
+study	汉字写在我的笔记本上。	Characters are written in my notebook.
+study	笔记本里有很多生词。	My notebook has many new words.
+study	生词要天天练习。	New words must be practised every day.
+study	练习以后，我去上课。	After practising, I go to class.
+study	上课的时候，我认真听老师讲课。	In class, I listen carefully to the teacher.
+study	老师讲了新的语法。	The teacher taught new grammar.
+study	新的语法有点难。	The new grammar is a bit hard.
+study	难的生词要多练习。	Difficult new words need lots of practice.
+word	这是我的书。	This is my book.
+word	他是一名老师。	He is a teacher.
+word	是的，我知道了。	Yes, I understand.
+word	今天天气很好，是吗？	The weather is nice today, isn't it?
+word	这不是我的手机。	This is not my phone.
+word	苹果是红色的。	Apples are red.
+word	我买了一个苹果。	I bought an apple.
+word	桌子上有三个人。	There are three people at the table.
+word	这个房间很大。	This room is big.
+word	那个商店在那边。	That shop is over there.
+word	每个学生都有一本书。	Every student has a book.
+word	一个人都没有。	There is not a single person.
+word	我吃了米饭。	I ate rice.
+word	他走了。	He left.
+word	今天下雨了。	It is raining today.
+word	我买了一本书了。	I have bought a book.
+word	快要下雨了。	It is about to rain.
+word	孩子睡着了。	The child fell asleep.
+word	我在家里。	I am at home.
+word	猫在桌子底下。	The cat is under the table.
+word	他在学习中文。	He is learning Chinese.
+word	车停在门外。	The car is parked outside.
+word	书在桌子上。	The book is on the table.
+word	我们在外面吃饭。	We eat outside.
+word	我有一本书。	I have a book.
+word	桌子上有一杯水。	There is a glass of water on the table.
+word	今天有考试。	There is an exam today.
+word	他很有钱。	He is very rich.
+word	没有人。	There is nobody.
+word	有没有问题？	Any questions?
+word	这是我的手。	This is my hand.
+word	请洗手以后吃饭。	Please wash your hands before eating.
+word	他拿着手机。	He is holding a phone.
+word	我的手表在桌子上。	My watch is on the table.
+word	她举起手来。	She raised her hand.
+word	手里拿着一本书。	Holding a book in the hand.
+word	这辆车开得很快。	This car drives fast.
+word	车里没有人。	There is nobody in the car.
+word	他坐公交车去学校。	He goes to school by bus.
+word	车站离这里很远。	The station is far from here.
+word	我的车坏了。	My car broke down.
+word	车从桥上过去了。	The car crossed the bridge.
+word	他说他很好。	He says he is fine.
+word	请你说慢一点。	Please speak more slowly.
+word	谁说的这句话？	Who said this sentence?
+word	我不知道怎么说。	I don't know how to say it.
+word	老师说今天休息。	The teacher says we rest today.
+word	别说那么大声。	Don't speak so loudly.
